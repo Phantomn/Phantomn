@@ -19,7 +19,7 @@
 I also design and run my own LLM-driven pipeline that automates the search. I choose the targets, and I report only what I have reproduced myself and proven to have real impact.
 
 - 🔭 **Current focus**: automating vulnerability analysis with LLMs
-- 🏭 **Work**: Doverunner, previously OT/ICS security research at CoreSecurity (IEC 62443, Achilles)
+- 🏭 **Work**: vulnerability research and a VAPT framework at Doverunner, previously OT/ICS security research at CoreSecurity (IEC 62443, Achilles)
 - 🛡️ **Exercises**: NATO CCDCOE Locked Shields 2025, 1st in DFIR and 6th of 17 overall with the Korea-Canada team
 
 ---
