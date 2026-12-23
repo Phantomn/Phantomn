@@ -73,3 +73,6 @@ I also design and run my own LLM-driven pipeline that automates the search. I ch
 <p align="center">
   <a href="https://www.viberank.app/profile/Phantomn"><img src="https://www.viberank.app/api/badge/Phantomn?style=v2" alt="viberank" /></a>
 </p>
+<p align="center">
+  <a href="https://buymeacoffee.com/ph4nt0mn"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="40" alt="Buy Me a Coffee" /></a>
+</p>
