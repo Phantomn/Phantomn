@@ -26,12 +26,13 @@ I also design and run my own LLM-driven pipeline that automates the search. I ch
 
 ### 🔬 Vulnerability Research
 
-25 CVEs since 2019. Targets link to a write-up or PoC, CVE numbers to the NVD record.
+26 CVEs since 2019. Targets link to a write-up or PoC, CVE numbers to the NVD record.
 
 | Target | What broke | CVE | CVSS |
 | :--- | :--- | :--- | :---: |
 | **[MariaDB](https://blog.ph4nt0m.xyz/en/blog/mariadb-frm-oob-read-vtable-hijack-rce/)** | `.frm` parsing out-of-bounds read, vtable hijack to RCE | [2026-107821](https://nvd.nist.gov/vuln/detail/CVE-2026-107821) | <img src="https://img.shields.io/badge/8.0-D4642A?style=flat-square" alt="8.0" /> |
 | **[llama.cpp](https://blog.ph4nt0m.xyz/en/blog/cve-2026-52130/)** | Uncontrolled recursion, reachable assertion, negative `top_n` | [2026-52130](https://nvd.nist.gov/vuln/detail/CVE-2026-52130), [52131](https://nvd.nist.gov/vuln/detail/CVE-2026-52131), [52132](https://nvd.nist.gov/vuln/detail/CVE-2026-52132) | <img src="https://img.shields.io/badge/7.5-D4642A?style=flat-square" alt="7.5" /> |
+| **[ipTIME routers](https://github.com/Phantomn/CVE/tree/HEAD/CVE-2025-55423)** | UPnP relay command injection across 163 models | [2025-55423](https://nvd.nist.gov/vuln/detail/CVE-2025-55423) | <img src="https://img.shields.io/badge/9.8-CF222E?style=flat-square" alt="9.8" /> |
 | **[netis MEX605](https://blog.ph4nt0m.xyz/en/blog/netis-mex605-vulnerability-research/)** | OS command injection, XSS | [2024-33791](https://nvd.nist.gov/vuln/detail/CVE-2024-33791), [33792](https://nvd.nist.gov/vuln/detail/CVE-2024-33792), [33793](https://nvd.nist.gov/vuln/detail/CVE-2024-33793) | <img src="https://img.shields.io/badge/9.8-CF222E?style=flat-square" alt="9.8" /> |
 | **[Linksys E5600](https://blog.ph4nt0m.xyz/en/blog/e5600-wps-command-injection/)** | Command injection | [2024-33788](https://nvd.nist.gov/vuln/detail/CVE-2024-33788), [33789](https://nvd.nist.gov/vuln/detail/CVE-2024-33789) | <img src="https://img.shields.io/badge/9.8-CF222E?style=flat-square" alt="9.8" /> |
 | **[Linux kernel](https://github.com/Phantomn/CVE)** | btrfs, ext4 and f2fs image fuzzing: use-after-free, out-of-bounds access, NULL dereference | [16 CVEs, 2019](https://github.com/Phantomn/CVE#bobfuzzer-2019) | <img src="https://img.shields.io/badge/7.8-D4642A?style=flat-square" alt="7.8" /> |
