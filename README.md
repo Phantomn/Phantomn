@@ -14,7 +14,7 @@
 
 ### 👻 About Me
 
-> I'm a vulnerability researcher. I have found bugs in **Linux kernel filesystems**, **routers**, **LLM inference engines** and **databases**.
+> I'm a vulnerability researcher. I work on bugs in **Linux kernel filesystems**, **routers**, **LLM inference engines** and **databases**.
 
 I also design and run my own LLM-driven pipeline that automates the search. I choose the targets, and I report only what I have reproduced myself and proven to have real impact.
 
@@ -37,7 +37,7 @@ I also design and run my own LLM-driven pipeline that automates the search. I ch
 | **[Linksys E5600](https://blog.ph4nt0m.xyz/en/blog/e5600-wps-command-injection/)** | Command injection | [2024-33788](https://nvd.nist.gov/vuln/detail/CVE-2024-33788), [33789](https://nvd.nist.gov/vuln/detail/CVE-2024-33789) | <img src="https://img.shields.io/badge/9.8-CF222E?style=flat-square" alt="9.8" /> |
 | **[Linux kernel](https://github.com/Phantomn/CVE)** | btrfs, ext4 and f2fs image fuzzing: use-after-free, out-of-bounds access, NULL dereference | [16 CVEs, 2019](https://github.com/Phantomn/CVE#bobfuzzer-2019) | <img src="https://img.shields.io/badge/7.8-D4642A?style=flat-square" alt="7.8" /> |
 
-<sub>CVSS is the highest score in each row. Router CVEs were found with the CoreSecurity team, kernel CVEs with a five-person Best of the Best (BoB) team.</sub>
+<sub>CVSS is the highest score in each row. Router CVEs were found with the CoreSecurity team, kernel CVEs with a five-person Best of the Best (BoB) team. The MariaDB bug was found by my teammate <a href="https://github.com/pinebudweiser">pinebudweiser</a>. I helped analyze and reproduce it and am jointly credited.</sub>
 
 ---
 
