@@ -11,20 +11,14 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      PROFILE_USERNAME: Phantomn
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Generate profile cards
-        run: python .github/scripts/generate_profile_cards.py
-
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=${{ github.repository_owner }}&theme=blue-green&hide_border=true&disable_animations=true
+          options: user=${{ github.repository_owner }}&background=0B0E13&stroke=263040&ring=6EA8FE&fire=6EA8FE&currStreakNum=F4F6F8&sideNums=F4F6F8&currStreakLabel=6EA8FE&sideLabels=8B98A9&dates=8B98A9&hide_border=true&disable_animations=true
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
